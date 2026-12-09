@@ -391,19 +391,11 @@ Projet-3/
 ├── rapport.md
 ├── journal.md
 │
-├── captures/
-│   ├── installation/
-│   ├── llama/
-│   ├── qwen/
-│   └── comparaison/
-│
-└── preuves/
-    ├── tests_dns/
-    ├── tests_informations/
-    └── tests_configuration_ip/
+├── captures
+
 ```
 
-Les captures d'écran doivent correspondre aux manipulations réellement effectuées.
+
 
 Le fichier `rapport.md` contient les résultats détaillés, les observations et les conclusions des expérimentations.
 
