@@ -419,4 +419,4 @@ Les tests ont permis d'identifier les capacités et les limites du modèle, nota
 
 La comparaison avec ChatGPT a permis d'observer les différences entre une solution locale et une solution accessible en ligne.
 
-**Projet réalisé dans le cadre d'un travail académique.**
+
